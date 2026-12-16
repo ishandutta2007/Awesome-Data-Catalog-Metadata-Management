@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Collibra](https://collibra.com)**  
-
-  Enterprise Data Intelligence Cloud uniting data cataloging, regulatory data governance, privacy compliance, business glossaries, data quality, and end-to-end lineage across hybrid estates.
-
-
-
-- **[Alation](https://alation.com)**  
-
-  Enterprise data intelligence and catalog platform combining behavioral query popularity scoring, automated stewardship workflows, business glossaries, and AI-assisted data discovery.
-
-
-
-- **[Atlan](https://atlan.com)**  
-
-  Active metadata management platform featuring automated column-level lineage, programmatic governance policies, embedded Slack/Teams collaboration, and business glossaries.
-
-
-
-- **[Oracle Cloud Infrastructure (OCI) Data Catalog](https://oracle.com)**  
-
-  Fully managed cloud metadata management and self-service data discovery service harvesting schemas across Oracle databases, object storage, MySQL, Hive, and Kafka with automated business glossary tagging.
-
-
-
-- **[Informatica Enterprise Data Catalog (EDC) & CDGC](https://informatica.com)**  
-
-  AI-powered enterprise metadata management and Cloud Data Governance & Catalog suite offering automated PII discovery, data quality scoring, and multi-system lineage.
-
-
-
-- **[Acryl Data (Managed DataHub Cloud)](https://acryldata.io)**  
-
-  Enterprise SaaS offering built atop open-source DataHub featuring real-time streaming metadata, data contracts, automated anomaly assertions, and AI documentation enrichment.
-
-
-
-- **[Select Star](https://selectstar.com)**  
-
-  Automated metadata management and data discovery platform analyzing warehouse query logs to map column-level lineage, table popularity, and BI dashboard dependencies.
-
-
-
-- **[CastorDoc (Catalog by Coalesce)](https://castordoc.com)**  
-
-  Collaborative data catalog and AI analytics assistant automating documentation, lineage visualization, and natural-language data discovery for modern data teams.
-
-
-
-- **[Secoda](https://secoda.co)**  
-
-  All-in-one AI-powered data discovery, catalog, lineage, and documentation workspace designed for rapid self-service analytics across Snowflake, BigQuery, dbt, and Looker.
-
-
-
-- **[Monte Carlo](https://montecarlodata.com)**  
-
-  Data + AI Observability platform pairing automated freshness/volume/schema anomaly detection with granular field-level lineage and catalog health insights.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Cloud Infrastructure (OCI) Data Catalog](https://oracle.com)** | Fully managed cloud metadata management and self-service data discovery service harvesting schemas across Oracle databases, object storage, MySQL, Hive, and Kafka with automated business glossary tagging. | Pay-As-You-Go based on active metadata/processing units per hour | No Always Free tier for Data Catalog; **$300 in free OCI credits for 30 days** via OCI Free Trial | **~$290B–$340B** market cap; **$67.4B** FY26 revenue (Oracle) |
+| **[Informatica Enterprise Data Catalog (EDC) & CDGC](https://informatica.com)** | AI-powered enterprise metadata management and Cloud Data Governance & Catalog suite offering automated PII discovery, data quality scoring, and multi-system lineage. | Starts at **~$100,000–$130,000/yr** (IPU-based enterprise bundles; up to $250,000+/yr) | No self-serve free trial for EDC/CDGC (sales-guided PoC only; **30-day free trial** for lighter CDI/CDQ modules) | **~$7.64B** market cap; **~$1.68B** annual revenue |
+| **[Collibra](https://collibra.com)** | Enterprise Data Intelligence Cloud uniting data cataloging, regulatory data governance, privacy compliance, business glossaries, data quality, and end-to-end lineage across hybrid estates. | Starts at **~$170,000/yr** (12-month enterprise base subscription) | No public free trial; sales-led demo and custom PoC only | **$5.25B** valuation; **~$350M** est. ARR |
+| **[Alation](https://alation.com)** | Enterprise data intelligence and catalog platform combining behavioral query popularity scoring, automated stewardship workflows, business glossaries, and AI-assisted data discovery. | Starts at **~$60,000/yr** (enterprise subscription) | No public free trial; sales-guided demo/PoC or sandbox only | **$1.7B** valuation; **~$100M–$500M** est. revenue |
+| **[Monte Carlo](https://montecarlodata.com)** | Data + AI Observability platform pairing automated freshness/volume/schema anomaly detection with granular field-level lineage and catalog health insights. | Starts at **~$50,000/yr** (consumption-based credits; Start/Scale/Enterprise tiers) | No self-serve free tier; **14–30 day** sales-guided PoC on a subset of data sources | **$1.6B** valuation; **~$81M+** est. ARR |
+| **[Atlan](https://atlan.com)** | Active metadata management platform featuring automated column-level lineage, programmatic governance policies, embedded Slack/Teams collaboration, and business glossaries. | Starts at **~$15,000–$50,000/yr** median ACV (**$120,000/yr** marketplace baseline) | No self-serve free trial; **14-day** sales-provisioned PoC / evaluation environment | **$750M** valuation; **~$10M–$50M** est. revenue |
+| **[Acryl Data (Managed DataHub Cloud)](https://acryldata.io)** | Enterprise SaaS offering built atop open-source DataHub featuring real-time streaming metadata, data contracts, automated anomaly assertions, and AI documentation enrichment. | Starts at **$75,000/yr** (Discover & Govern, up to 20 MAUs) | No self-serve cloud trial (demo/trial via sales); **DataHub Core** is free forever (Apache 2.0 OSS, self-hosted) | **$65M** total funding; **~$3M–$8.5M+** est. ARR |
+| **[CastorDoc (Catalog by Coalesce)](https://castordoc.com)** | Collaborative data catalog and AI analytics assistant automating documentation, lineage visualization, and natural-language data discovery for modern data teams. | Starts at **~$150/user/month** or **~$10,000/yr** starter cloud tier (enterprise from ~$100,000/yr) | **14-day free trial** on Coalesce platform | Acquired by Coalesce (**$87M+** total funding); **$26M** pre-acquisition funding |
+| **[Select Star](https://selectstar.com)** | Automated metadata management and data discovery platform analyzing warehouse query logs to map column-level lineage, table popularity, and BI dashboard dependencies. | Historically **$270–$300/month** base (now integrated into Snowflake Horizon Catalog) | Historically offered a **free trial**; standalone sign-ups sunset post-Snowflake acquisition | Acquired by Snowflake (**$20M** pre-acquisition funding; **~$5.3M** est. ARR) |
+| **[Secoda](https://secoda.co)** | All-in-one AI-powered data discovery, catalog, lineage, and documentation workspace designed for rapid self-service analytics across Snowflake, BigQuery, dbt, and Looker. | Historically **$50–$99/month** entry tier (now custom quote via Atlassian) | **Free trial** available for core cataloging, lineage, and AI features | Acquired by Atlassian (**$16.3M** pre-acquisition funding) |
 
 
 
