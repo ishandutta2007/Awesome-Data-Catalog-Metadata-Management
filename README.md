@@ -56,64 +56,64 @@ The global **Data Catalog** market is estimated at **$3.7B–$4.4B** in 2026 (wi
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Unified open-source metadata repository, data quality profiler, and data collaboration workspace offering interactive lineage graphs, glossary terms, and native data quality tests.
 
-- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Leading modern open-source active metadata platform built on a stream-first architecture supporting real-time column lineage, data contracts, business glossaries, and 80+ connectors.
 
-- **[SQLGlot](https://github.com/tobymao/sqlglot)** [![GitHub stars](https://img.shields.io/github/stars/tobymao/sqlglot?style=social&color=white)](https://github.com/tobymao/sqlglot/stargazers)  
+- **[SQLGlot](https://github.com/tobymao/sqlglot)** [![GitHub_Stars](https://img.shields.io/github/stars/tobymao/sqlglot?style=social&color=white)](https://github.com/tobymao/sqlglot/stargazers)  
   Zero-dependency Python SQL parser, transpiler, optimizer, and engine used widely for static column-level lineage extraction across 20+ SQL dialects.
 
-- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
+- **[Apache Iceberg](https://github.com/apache/iceberg)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/iceberg?style=social&color=white)](https://github.com/apache/iceberg/stargazers)  
   Open table format for huge analytic datasets providing snapshot isolation, schema evolution, and a standardized REST Catalog specification for modern lakehouses.
 
-- **[CKAN](https://github.com/ckan/ckan)** [![GitHub stars](https://img.shields.io/github/stars/ckan/ckan?style=social&color=white)](https://github.com/ckan/ckan/stargazers)  
+- **[CKAN](https://github.com/ckan/ckan)** [![GitHub_Stars](https://img.shields.io/github/stars/ckan/ckan?style=social&color=white)](https://github.com/ckan/ckan/stargazers)  
   The world's leading open-source data portal and metadata management platform powering enterprise, government, and research data hubs with customizable schemas and REST APIs.
 
-- **[Amundsen (Linux Foundation)](https://github.com/amundsen-io/amundsen)** [![GitHub stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
+- **[Amundsen (Linux Foundation)](https://github.com/amundsen-io/amundsen)** [![GitHub_Stars](https://img.shields.io/github/stars/amundsen-io/amundsen?style=social&color=white)](https://github.com/amundsen-io/amundsen/stargazers)  
   Open-source data discovery and metadata engine created at Lyft that indexes tables, dashboards, and users using PageRank-style query popularity scoring.
 
-- **[SchemaSpy](https://github.com/schemaspy/schemaspy)** [![GitHub stars](https://img.shields.io/github/stars/schemaspy/schemaspy?style=social&color=white)](https://github.com/schemaspy/schemaspy/stargazers)  
+- **[SchemaSpy](https://github.com/schemaspy/schemaspy)** [![GitHub_Stars](https://img.shields.io/github/stars/schemaspy/schemaspy?style=social&color=white)](https://github.com/schemaspy/schemaspy/stargazers)  
   Open-source database metadata analyzer generating interactive HTML entity-relationship (ER) diagrams, foreign-key graphs, and schema dictionaries from live SQL databases.
 
-- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** [![GitHub stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
+- **[Unity Catalog (Open Source)](https://github.com/unitycatalog/unitycatalog)** [![GitHub_Stars](https://img.shields.io/github/stars/unitycatalog/unitycatalog?style=social&color=white)](https://github.com/unitycatalog/unitycatalog/stargazers)  
   Open, multi-modal catalog for data and AI governing tabular datasets (Delta Lake, Apache Iceberg, UniForm), unstructured volumes, and AI tools across compute engines.
 
-- **[Apache Gravitino](https://github.com/apache/gravitino)** [![GitHub stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
+- **[Apache Gravitino](https://github.com/apache/gravitino)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/gravitino?style=social&color=white)](https://github.com/apache/gravitino/stargazers)  
   High-performance, geo-distributed federated metadata lake managing relational, lakehouse (Iceberg/Hudi/Paimon), messaging, and AI/fileset catalogs under one unified namespace.
 
-- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
+- **[OpenLineage](https://github.com/OpenLineage/OpenLineage)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
   Open standard and framework for capturing and emitting real-time job runs, dataset versions, and column-level lineage across Airflow, Spark, dbt, and Flink.
 
-- **[Marquez](https://github.com/MarquezProject/marquez)** [![GitHub stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
+- **[Marquez](https://github.com/MarquezProject/marquez)** [![GitHub_Stars](https://img.shields.io/github/stars/MarquezProject/marquez?style=social&color=white)](https://github.com/MarquezProject/marquez/stargazers)  
   Reference metadata server for OpenLineage, collecting, aggregating, and visualizing data ecosystem lineage and job execution metadata.
 
-- **[Apache Atlas](https://github.com/apache/atlas)** [![GitHub stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
+- **[Apache Atlas](https://github.com/apache/atlas)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
   Mature open-source metadata management and data governance framework providing classification tagging, audit trails, lineage visualization, and Apache Ranger policy enforcement.
 
-- **[Apache Polaris (Incubating)](https://github.com/apache/polaris)** [![GitHub stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
+- **[Apache Polaris (Incubating)](https://github.com/apache/polaris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/polaris?style=social&color=white)](https://github.com/apache/polaris/stargazers)  
   Vendor-neutral open-source catalog implementation for Apache Iceberg supporting the Iceberg REST Catalog protocol, credential vending, and fine-grained RBAC.
 
-- **[Metacat (Netflix)](https://github.com/Netflix/metacat)** [![GitHub stars](https://img.shields.io/github/stars/Netflix/metacat?style=social&color=white)](https://github.com/Netflix/metacat/stargazers)  
+- **[Metacat (Netflix)](https://github.com/Netflix/metacat)** [![GitHub_Stars](https://img.shields.io/github/stars/Netflix/metacat?style=social&color=white)](https://github.com/Netflix/metacat/stargazers)  
   Unified metadata management and federated catalog service built by Netflix providing a single API over Hive, Iceberg, S3, Redshift, Snowflake, and relational stores.
 
-- **[SQLLineage](https://github.com/reata/sqllineage)** [![GitHub stars](https://img.shields.io/github/stars/reata/sqllineage?style=social&color=white)](https://github.com/reata/sqllineage/stargazers)  
+- **[SQLLineage](https://github.com/reata/sqllineage)** [![GitHub_Stars](https://img.shields.io/github/stars/reata/sqllineage?style=social&color=white)](https://github.com/reata/sqllineage/stargazers)  
   SQL Lineage Analysis Tool powered by Python, extracting table- and column-level dependencies with an interactive DAG visualization UI.
 
-- **[Project Nessie](https://github.com/projectnessie/nessie)** [![GitHub stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers)  
+- **[Project Nessie](https://github.com/projectnessie/nessie)** [![GitHub_Stars](https://img.shields.io/github/stars/projectnessie/nessie?style=social&color=white)](https://github.com/projectnessie/nessie/stargazers)  
   Git-like transactional catalog for Apache Iceberg data lakes enabling teams to branch, tag, merge, and govern historical dataset snapshots across engines.
 
-- **[Egeria (LF AI & Data)](https://github.com/odpi/egeria)** [![GitHub stars](https://img.shields.io/github/stars/odpi/egeria?style=social&color=white)](https://github.com/odpi/egeria/stargazers)  
+- **[Egeria (LF AI & Data)](https://github.com/odpi/egeria)** [![GitHub_Stars](https://img.shields.io/github/stars/odpi/egeria?style=social&color=white)](https://github.com/odpi/egeria/stargazers)  
   Open-source metadata and governance interoperability framework synchronizing metadata automatically across heterogeneous enterprise catalogs, engines, and cloud platforms.
 
-- **[Spline](https://github.com/AbsaOSS/spline)** [![GitHub stars](https://img.shields.io/github/stars/AbsaOSS/spline?style=social&color=white)](https://github.com/AbsaOSS/spline/stargazers)  
+- **[Spline](https://github.com/AbsaOSS/spline)** [![GitHub_Stars](https://img.shields.io/github/stars/AbsaOSS/spline?style=social&color=white)](https://github.com/AbsaOSS/spline/stargazers)  
   Data lineage tracking and visualization tool for Apache Spark pipelines, capturing execution plans and dataset transformations automatically.
 
-- **[Magda](https://github.com/magda-io/magda)** [![GitHub stars](https://img.shields.io/github/stars/magda-io/magda?style=social&color=white)](https://github.com/magda-io/magda/stargazers)  
+- **[Magda](https://github.com/magda-io/magda)** [![GitHub_Stars](https://img.shields.io/github/stars/magda-io/magda?style=social&color=white)](https://github.com/magda-io/magda/stargazers)  
   Federated, open-source data catalog platform designed to crawl, index, enrich, and search disparate organizational data repositories through one unified web UI.
 
-- **[dbt Docs (`dbt-core`)](https://github.com/dbt-labs/dbt-docs)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-docs?style=social&color=white)](https://github.com/dbt-labs/dbt-docs/stargazers)  
+- **[dbt Docs (`dbt-core`)](https://github.com/dbt-labs/dbt-docs)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-docs?style=social&color=white)](https://github.com/dbt-labs/dbt-docs/stargazers)  
   Built-in static documentation and interactive DAG lineage explorer generating searchable model descriptions, column definitions, and data contracts directly from dbt projects.
 
 ### 🧩 Additional Strong Open-Source Options
